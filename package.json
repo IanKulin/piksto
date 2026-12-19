@@ -1,6 +1,6 @@
 {
   "name": "piksto",
-  "version": "0.1.7",
+  "version": "0.1.9",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -37,5 +37,8 @@
     "eslint": "^10.2.0",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "^3.8.3"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
   }
 }
